@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-reservedvram-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-ReservedVRAM with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-reservedvram-offline"
+Upstream = "https://github.com/Windecay/ComfyUI-ReservedVRAM.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-ReservedVRAM (Offline)"
+Icon = ""
